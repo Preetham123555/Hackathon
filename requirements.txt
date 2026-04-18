@@ -1,0 +1,7 @@
+moviepy==1.0.3
+groq
+mediapipe
+librosa
+opencv-python
+streamlit
+numpy
